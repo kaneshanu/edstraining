@@ -11,11 +11,11 @@
   order: 1;
 }
 
-.newcolumns > div > .columns-img-col {
+.newcolumns > div > .newcolumns-img-col {
   order: 0;
 }
 
-.newcolumns > div > .columns-img-col img {
+.newcolumns > div > .newcolumns-img-col img {
   display: block;
 }
 
