@@ -12,6 +12,12 @@ import {
   loadCSS,
 } from './aem.js';
 
+import { decorateExternalImages } from './path/to/external-image-module.js';
+
+export function decorateMain(main) {
+  decorateExternalImages(main, '//External Image//');
+}
+
 /**
  * Builds hero block and prepends to main in a new section.
  * @param {Element} main The container element
